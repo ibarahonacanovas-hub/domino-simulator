@@ -1,0 +1,4 @@
+﻿  Domino.cpp
+E:\Copia de la UNIVERSIDAD\PRIMER AÑO\PRIMER AÑO\FP\Domino\PruebaDomino\PruebaDomino\Domino.cpp(142,12): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+E:\Copia de la UNIVERSIDAD\PRIMER AÑO\PRIMER AÑO\FP\Domino\PruebaDomino\PruebaDomino\Domino.cpp(141,7): warning C4101: 'puede': variable local sin referencia
+  PruebaDomino.vcxproj -> E:\Copia de la UNIVERSIDAD\PRIMER AÑO\PRIMER AÑO\FP\Domino\PruebaDomino\Debug\PruebaDomino.exe
